@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="等值分数与比较：用分数墙发现等值分数，学会化简、通分和比较分数大小。配互动模拟器与引导问题。">
+  <title>等值分数与比较 · 分数 Fractions | 数学核心概念库</title>
+  <link rel="stylesheet" href="../concepts.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="brand-icon">∑</span> 数学核心概念库 · LEARN BY CONCEPT</a>
+  <nav class="pagenav">
+    <a href="index.html">← 分数专题</a>
+    <a href="#see">看见</a>
+    <a href="#understand">理解</a>
+    <a href="#explain">表达</a>
+    <a href="#apply">运用</a>
+    <a href="add-subtract.html">下一站 →</a>
+  </nav>
+</div></header>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">分数 Fractions · 第 2 站</span>
+    <h1>等值分数与比较 <span>Equivalence &amp; Comparison</span></h1>
+    <p class="lead">同一个数可以有很多分数名字：<span class="fr"><span>1</span><span>2</span></span> = <span class="fr"><span>2</span><span>4</span></span> = <span class="fr"><span>3</span><span>6</span></span>。看懂<b>等值分数</b>，化简、通分和比较大小就都通了——它也是下一站分数加减的钥匙。</p>
+  </header>
+
+  <!-- ============ 看见 ============ -->
+  <section id="see">
+    <h2>👀 看见数学<span class="en">See It</span></h2>
+    <p class="sub">这是<b>分数墙 Fraction Wall</b>。输入一个分数，橙色竖线标出它的位置，所有与它<b>等值</b>的分数会亮起来。</p>
+    <div class="explorer">
+      <div class="card">
+        <svg id="fw-svg" viewBox="0 0 640 430" width="100%" role="img" aria-label="分数墙"></svg>
+      </div>
+      <div class="card">
+        <label>分子 Numerator</label>
+        <input type="number" id="fw-num" min="0" max="12" value="1">
+        <label>分母 Denominator</label>
+        <input type="number" id="fw-den" min="1" max="12" value="2">
+        <div class="readout" id="fw-readout"></div>
+        <div class="pill" id="fw-equiv"></div>
+        <div class="ask" style="margin-top:16px"><span class="who">试一试 · Try</span>
+          <p>输入 ½，哪些分数和它对齐？再试试 ⅔。</p>
+          <p>⅓ 和 ¼ 之间还有别的分数吗？（提示：看第 7、第 12 行）</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 理解 ============ -->
+  <section id="understand">
+    <h2>💡 理解数学<span class="en">Understand It</span></h2>
+
+    <h3>为什么会等值？——乘以"1"</h3>
+    <div class="grid2">
+      <div class="card"><span class="tag t">性质 Property of One</span>
+        <p>任何数乘 1 都不变，而 <span class="fr"><span>2</span><span>2</span></span>、<span class="fr"><span>3</span><span>3</span></span>、<span class="fr"><span>10</span><span>10</span></span> 都是 1 的化身。所以：</p>
+        <p class="big" style="color:var(--ink)"><span class="fr"><span>1</span><span>2</span></span> × <span class="fr"><span>3</span><span>3</span></span> = <span class="fr"><span>3</span><span>6</span></span></p>
+        <p>分子分母<b>同乘</b>（或<b>同除</b>）一个不为 0 的数，分数大小不变——只是把每份切得更细（或合得更粗），涂色面积没变。</p></div>
+      <div class="card"><span class="tag o">化简 Simplify</span>
+        <p>反着做就是化简：分子分母同除以它们的<b>最大公因数 GCF</b>，直到互质为止。</p>
+        <p class="big" style="color:var(--ink)"><span class="fr"><span>8</span><span>12</span></span> ÷ <span class="fr"><span>4</span><span>4</span></span> = <span class="fr"><span>2</span><span>3</span></span></p>
+        <p>化到最简的分数叫<b>最简分数</b> <span class="term-en">simplest form</span>。</p></div>
+    </div>
+
+    <h3 style="margin-top:28px">互动：化简一步步</h3>
+    <div class="explorer">
+      <div class="card">
+        <label>输入一个分数试试（如 18/24）</label>
+        <div style="display:flex;gap:10px;align-items:center">
+          <input type="number" id="sp-num" min="1" max="99" value="18" style="width:90px">
+          <span class="big">/</span>
+          <input type="number" id="sp-den" min="1" max="99" value="24" style="width:90px">
+        </div>
+        <ol class="steps" id="sp-steps"></ol>
+      </div>
+      <div class="card">
+        <div class="readout" id="sp-readout"></div>
+        <div class="pill" id="sp-note"></div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:28px">比较分数的三种策略</h3>
+    <div class="grid3">
+      <div class="card"><span class="tag t">① 同分母</span>
+        <p>分母相同，分子大的大：<span class="fr"><span>5</span><span>8</span></span> &gt; <span class="fr"><span>3</span><span>8</span></span>。</p></div>
+      <div class="card"><span class="tag o">② 同分子</span>
+        <p>分子相同，<b>分母小的反而大</b>：<span class="fr"><span>1</span><span>3</span></span> &gt; <span class="fr"><span>1</span><span>8</span></span>（切的份数少，每份更大）。</p></div>
+      <div class="card"><span class="tag p">③ 基准数 Benchmark</span>
+        <p>和 <span class="fr"><span>1</span><span>2</span></span>、1 比一比：<span class="fr"><span>4</span><span>9</span></span> 不到一半，<span class="fr"><span>5</span><span>8</span></span> 超过一半，所以 <span class="fr"><span>5</span><span>8</span></span> 大。都不行再<b>通分</b>比较。</p></div>
+    </div>
+
+    <h3 style="margin-top:28px">互动：分数比较器</h3>
+    <p class="sub">输入两个分数，先猜哪个大，再点"比较"验证。注意看两条分数条如何被<b>通分</b>到同样的小格。</p>
+    <div class="explorer">
+      <div class="card">
+        <svg id="cp-svg" viewBox="0 0 640 230" width="100%" role="img" aria-label="两个分数的分数条比较"></svg>
+      </div>
+      <div class="card">
+        <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+          <div><label>分数 A</label>
+            <div style="display:flex;gap:6px;align-items:center">
+              <input type="number" id="cp-a-num" min="0" max="12" value="2" style="width:70px"><span class="big">/</span>
+              <input type="number" id="cp-a-den" min="1" max="12" value="3" style="width:70px">
+            </div></div>
+          <div><label>分数 B</label>
+            <div style="display:flex;gap:6px;align-items:center">
+              <input type="number" id="cp-b-num" min="0" max="12" value="3" style="width:70px"><span class="big">/</span>
+              <input type="number" id="cp-b-den" min="1" max="12" value="5" style="width:70px">
+            </div></div>
+        </div>
+        <button id="cp-go" class="on" style="margin-top:14px">比较 Compare</button>
+        <div class="readout" id="cp-readout"></div>
+        <ol class="steps" id="cp-steps"></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 表达 ============ -->
+  <section id="explain">
+    <h2>🗣️ 表达数学<span class="en">Explain It</span></h2>
+    <div class="grid2">
+      <div class="ask"><span class="who">说一说 · Explain</span>
+        <p>"为什么分子分母同乘一个数，分数大小不变？用切披萨说明。"</p>
+        <p>"⅙ 和 ⅛，哪个大？不许通分，用'每份大小'解释。"</p></div>
+      <div class="ask"><span class="who">辨一辨 · Critique</span>
+        <p>"小红说：'4⁄6 化简时我把分子减 2、分母减 2，得 2⁄4。'她哪里错了？"</p>
+        <p>"小明说 3⁄8 &gt; 1⁄2，因为 3 比 1 大。怎么用基准数反驳？"</p></div>
+    </div>
+  </section>
+
+  <!-- ============ 运用 ============ -->
+  <section id="apply">
+    <h2>🧩 运用数学<span class="en">Apply It</span></h2>
+    <h3>快速自测<span class="en">Quick Check</span></h3>
+    <div class="card" id="quiz">
+      <div class="q" data-a="1">
+        <p><b>1.</b> 下面哪个分数与 ¾ 等值？</p>
+        <button>6⁄9</button><button>9⁄12</button><button>4⁄5</button>
+        <div class="fb"></div>
+      </div>
+      <div class="q" data-a="0">
+        <p><b>2.</b> 20⁄24 的最简分数是？</p>
+        <button>5⁄6</button><button>10⁄12</button><button>4⁄6</button>
+        <div class="fb"></div>
+      </div>
+      <div class="q" data-a="2">
+        <p><b>3.</b> 比较：5⁄9 ○ 4⁄7，应填？</p>
+        <button>=</button><button>&gt;</button><button>&lt;</button>
+        <div class="fb"></div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:28px">继续学习</h3>
+    <div class="res">
+      <div class="info"><b>下一站：分数加减</b>
+        <p>通分学会了，加减就只剩"数一数"。</p></div>
+      <a class="btn" href="add-subtract.html">进入第 3 站 →</a>
+    </div>
+    <div class="res">
+      <div class="info"><b>IXL 技能练习</b>
+        <p>搜索技能：Equivalent fractions · Simplify fractions · Compare fractions</p></div>
+      <a class="btn alt" href="https://www.ixl.com/math" target="_blank" rel="noopener">前往 IXL →</a>
+    </div>
+  </section>
+</div>
+
+<footer><a href="index.html">分数专题</a> · <a href="../index.html">数学核心概念库</a> · Joy Family Learning ✨</footer>
+
+<script>
+const svgNS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent){const e=document.createElementNS(svgNS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;}
+const TEAL='#087f79',TEAL_L='#e3f5f0',ORANGE='#f07846',ORANGE_L='#fff0e6',PURPLE='#7962cb',INK='#172c3a';
+function gcd(a,b){return b?gcd(b,a%b):a;}
+
+// ---------- 分数墙 ----------
+function drawWall(){
+  const num=Math.max(0,+document.getElementById('fw-num').value||0);
+  const den=Math.min(12,Math.max(1,+document.getElementById('fw-den').value||1));
+  const svg=document.getElementById('fw-svg');svg.innerHTML='';
+  const x0=46,w=580,rh=30,gap=3;
+  const val=num/den;
+  const equivs=[];
+  for(let d=1;d<=12;d++){
+    const y=12+(d-1)*(rh+gap);
+    el('text',{x:x0-8,y:y+rh/2+4,'text-anchor':'end','font-size':12,'font-weight':800,fill:INK},svg).textContent='1/'+d;
+    const match=(num*d)%den===0&&val<=1; // 该行是否能精确表示 val（整数判断，避免浮点误差）
+    const k=num*d/den;
+    for(let i=0;i<d;i++){
+      const hit=match&&i<k;
+      el('rect',{x:x0+i*w/d,y,width:w/d-1.5,height:rh,rx:5,
+        fill:hit?(d===den?ORANGE:TEAL):TEAL_L,stroke:INK,'stroke-width':.8,opacity:hit?.95:.9},svg);
+    }
+    if(match&&k>0&&d!==den)equivs.push(k+'/'+d);
+  }
+  if(val<=1){
+    const lx=x0+w*val;
+    el('line',{x1:lx,y1:6,x2:lx,y2:12+12*(rh+gap),stroke:ORANGE,'stroke-width':3,'stroke-dasharray':'6 4'},svg);
+  }
+  document.getElementById('fw-readout').innerHTML=
+    `<span class="fr big"><span>${num}</span><span>${den}</span></span>${val>1?' （大于 1，墙上只显示 0 到 1）':''}`;
+  document.getElementById('fw-equiv').textContent=
+    val>1?'试试一个不超过 1 的分数。':
+    (equivs.length?`墙上的等值分数：${equivs.join(' = ')}`:'在 1 到 12 的分母中没有别的等值分数。');
+}
+['fw-num','fw-den'].forEach(id=>document.getElementById(id).addEventListener('input',drawWall));
+drawWall();
+
+// ---------- 化简一步步 ----------
+function simplify(){
+  const n=Math.max(1,+document.getElementById('sp-num').value||1);
+  const d=Math.max(1,+document.getElementById('sp-den').value||1);
+  const steps=document.getElementById('sp-steps');
+  let a=n,b=d,html='';
+  let g=gcd(a,b);
+  if(g===1){html=`<li>${n} 和 ${d} 没有公因数（互质）。</li><li>它已经是最简分数了！</li>`;}
+  else{
+    html=`<li>找最大公因数：GCF(${n}, ${d}) = <b>${g}</b></li>`;
+    html+=`<li>分子分母同除以 ${g}：${n} ÷ ${g} = ${n/g}，${d} ÷ ${g} = ${d/g}</li>`;
+    html+=`<li>检查：${n/g} 和 ${d/g} 互质，化简完成 ✅</li>`;
+    a=n/g;b=d/g;
+  }
+  steps.innerHTML=html;
+  document.getElementById('sp-readout').innerHTML=
+    `<span class="fr big"><span>${n}</span><span>${d}</span></span> = <span class="fr big" style="color:var(--teal)"><span>${a}</span><span>${b}</span></span>`;
+  document.getElementById('sp-note').textContent=
+    g===1?'已是最简分数 simplest form。':`同除以 ${g}，大小不变，只是"合得更粗"。`;
+}
+['sp-num','sp-den'].forEach(id=>document.getElementById(id).addEventListener('input',simplify));
+simplify();
+
+// ---------- 比较器 ----------
+function drawBar(svg,y,num,den,subDen,color,label){
+  const x0=70,w=540,h=38;
+  for(let i=0;i<subDen;i++){
+    el('rect',{x:x0+i*w/subDen,y,width:w/subDen,height:h,
+      fill:i<num*subDen/den?color:'#f2f5f1',stroke:INK,'stroke-width':.7},svg);
+  }
+  for(let i=0;i<=den;i++)
+    el('line',{x1:x0+i*w/den,y1:y,x2:x0+i*w/den,y2:y+h,stroke:INK,'stroke-width':2},svg);
+  el('text',{x:x0-10,y:y+h/2+5,'text-anchor':'end','font-size':14,'font-weight':900,fill:color},svg).textContent=label;
+}
+function drawCompare(showCommon){
+  const an=+document.getElementById('cp-a-num').value||0,ad=Math.max(1,+document.getElementById('cp-a-den').value||1);
+  const bn=+document.getElementById('cp-b-num').value||0,bd=Math.max(1,+document.getElementById('cp-b-den').value||1);
+  const svg=document.getElementById('cp-svg');svg.innerHTML='';
+  const lcd=ad*bd/gcd(ad,bd);
+  el('text',{x:70,y:28,'font-size':13,'font-weight':800,fill:INK},svg).textContent=showCommon?`通分到同样的小格（LCD = ${lcd}）`:'先看一看，猜猜哪个大？';
+  drawBar(svg,45,an,ad,showCommon?lcd:ad,TEAL,`A ${an}/${ad}`);
+  drawBar(svg,125,bn,bd,showCommon?lcd:bd,ORANGE,`B ${bn}/${bd}`);
+  return {an,ad,bn,bd,lcd};
+}
+let compared=false;
+function compare(){
+  const {an,ad,bn,bd,lcd}=drawCompare(true);
+  const a2=an*lcd/ad,b2=bn*lcd/bd;
+  const sym=a2>b2?'>':a2<b2?'<':'=';
+  document.getElementById('cp-readout').innerHTML=
+    `<span style="color:var(--teal)">${an}/${ad}</span> <b style="font-size:1.4rem">${sym}</b> <span style="color:var(--orange)">${bn}/${bd}</span>`;
+  document.getElementById('cp-steps').innerHTML=
+    `<li>最小公分母 LCD(${ad}, ${bd}) = <b>${lcd}</b></li>`+
+    `<li>${an}/${ad} = <b>${a2}/${lcd}</b>，${bn}/${bd} = <b>${b2}/${lcd}</b></li>`+
+    `<li>分母相同比分子：${a2} ${sym} ${b2}，所以 ${an}/${ad} ${sym} ${bn}/${bd}</li>`;
+  compared=true;
+}
+document.getElementById('cp-go').addEventListener('click',compare);
+['cp-a-num','cp-a-den','cp-b-num','cp-b-den'].forEach(id=>
+  document.getElementById(id).addEventListener('input',()=>{
+    compared=false;drawCompare(false);
+    document.getElementById('cp-readout').textContent='';
+    document.getElementById('cp-steps').innerHTML='';
+  }));
+drawCompare(false);
+
+// ---------- 快速自测 ----------
+document.querySelectorAll('#quiz .q').forEach(q=>{
+  const ans=+q.dataset.a,btns=q.querySelectorAll('button'),fb=q.querySelector('.fb');
+  btns.forEach((b,i)=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('right','wrong'));
+    if(i===ans){b.classList.add('right');fb.textContent='✅ 对了！';fb.style.color='var(--teal)';}
+    else{b.classList.add('wrong');fb.textContent='再试试：通分或化简后再比较。';fb.style.color='var(--orange)';}
+  }));
+});
+</script>
+</body>
+</html>

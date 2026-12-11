@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="分数乘除：用面积模型看见分数乘分数，用'里面有几个'理解除法，明白为什么除以分数等于乘倒数。配互动模拟器与引导问题。">
+  <title>分数乘除 · 分数 Fractions | 数学核心概念库</title>
+  <link rel="stylesheet" href="../concepts.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="brand-icon">∑</span> 数学核心概念库 · LEARN BY CONCEPT</a>
+  <nav class="pagenav">
+    <a href="index.html">← 分数专题</a>
+    <a href="#see">看见</a>
+    <a href="#understand">理解</a>
+    <a href="#explain">表达</a>
+    <a href="#apply">运用</a>
+  </nav>
+</div></header>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">分数 Fractions · 第 4 站</span>
+    <h1>分数乘除 <span>Multiplication &amp; Division</span></h1>
+    <p class="lead">"<span class="fr"><span>1</span><span>2</span></span> × <span class="fr"><span>1</span><span>3</span></span>"读作"三分之一的<b>一半</b>"——乘法是"取一部分的一部分"。除法则问"<b>里面装得下几个</b>"。看懂这两个意思，公式就不用死记了。</p>
+  </header>
+
+  <!-- ============ 看见 ============ -->
+  <section id="see">
+    <h2>👀 看见数学<span class="en">See It</span></h2>
+    <h3>面积模型：分数 × 分数</h3>
+    <p class="sub">一个正方形代表 1。竖着取 A（青色），横着取 B（橙色），<b>重叠的部分</b>（深色）就是 A × B。</p>
+    <div class="explorer">
+      <div class="card">
+        <svg id="am-svg" viewBox="0 0 640 320" width="100%" role="img" aria-label="分数乘法面积模型"></svg>
+      </div>
+      <div class="card">
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <div><label>分数 A（竖切）</label>
+            <div style="display:flex;gap:6px;align-items:center">
+              <input type="number" id="am-a-num" min="0" max="10" value="2" style="width:70px"><span class="big">/</span>
+              <input type="number" id="am-a-den" min="1" max="10" value="3" style="width:70px">
+            </div></div>
+          <div><label>分数 B（横切）</label>
+            <div style="display:flex;gap:6px;align-items:center">
+              <input type="number" id="am-b-num" min="0" max="10" value="1" style="width:70px"><span class="big">/</span>
+              <input type="number" id="am-b-den" min="1" max="10" value="2" style="width:70px">
+            </div></div>
+        </div>
+        <div class="readout" id="am-readout"></div>
+        <div class="pill" id="am-note"></div>
+        <div class="ask" style="margin-top:16px"><span class="who">试一试 · Try</span>
+          <p>为什么分母相乘？数一数小格总数。</p>
+          <p>为什么分子相乘？数一数深色格子。</p>
+          <p>试试 ½ × 8⁄10：结果比 8⁄10 大还是小？</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:36px">除法：里面装得下几个？</h3>
+    <p class="sub">"2 ÷ <span class="fr"><span>1</span><span>4</span></span>" 的意思是：<b>2 里面有几个 ¼？</b>把每个 1 切成 4 份，数一数。</p>
+    <div class="explorer">
+      <div class="card">
+        <svg id="dv-svg" viewBox="0 0 640 220" width="100%" role="img" aria-label="分数除法演示"></svg>
+      </div>
+      <div class="card">
+        <label>被除数（整数） Dividend</label>
+        <input type="number" id="dv-whole" min="1" max="6" value="2">
+        <label>除以单位分数 1/d，d =</label>
+        <input type="number" id="dv-den" min="2" max="12" value="4">
+        <div class="readout" id="dv-readout"></div>
+        <div class="pill" id="dv-note"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 理解 ============ -->
+  <section id="understand">
+    <h2>💡 理解数学<span class="en">Understand It</span></h2>
+
+    <div class="grid2">
+      <div class="card"><span class="tag t">乘法规则 Multiply</span>
+        <p>分子乘分子，分母乘分母：</p>
+        <p class="big" style="color:var(--ink)"><span class="fr"><span>a</span><span>b</span></span> × <span class="fr"><span>c</span><span>d</span></span> = <span class="fr"><span>a·c</span><span>b·d</span></span></p>
+        <ul>
+          <li><b>先约分再乘</b>更轻松：<span class="fr"><span>3</span><span>4</span></span> × <span class="fr"><span>8</span><span>9</span></span> → 约去 3 和 4，得 <span class="fr"><span>2</span><span>3</span></span>。</li>
+          <li>整数当作分母为 1 的分数：8 = <span class="fr"><span>8</span><span>1</span></span>。</li>
+          <li>带分数<b>先化成假分数</b>再乘。</li>
+        </ul></div>
+      <div class="card"><span class="tag o">除法规则 Divide</span>
+        <p>除以一个分数 = 乘它的<b>倒数</b> <span class="term-en">reciprocal</span>：</p>
+        <p class="big" style="color:var(--ink)"><span class="fr"><span>a</span><span>b</span></span> ÷ <span class="fr"><span>c</span><span>d</span></span> = <span class="fr"><span>a</span><span>b</span></span> × <span class="fr"><span>d</span><span>c</span></span></p>
+        <ul>
+          <li>倒数：把分子分母颠倒，<span class="fr"><span>3</span><span>4</span></span> 的倒数是 <span class="fr"><span>4</span><span>3</span></span>；一个数乘它的倒数等于 1。</li>
+          <li>0 没有倒数，所以不能除以 0。</li>
+        </ul></div>
+    </div>
+
+    <h3 style="margin-top:28px">为什么"除以分数 = 乘倒数"？</h3>
+    <div class="card">
+      <p>用"里面有几个"想：<b>2 ÷ ¼ = 8</b>，因为每个 1 里有 4 个 ¼，2 里就有 2 × 4 = 8 个。你看——除以 <span class="fr"><span>1</span><span>4</span></span> 的效果恰好是<b>乘 4</b>。</p>
+      <p>再进一步：÷ <span class="fr"><span>3</span><span>4</span></span> 就是"先 ÷ ¼（即 ×4），但 ¾ 是 3 个 ¼，装的组数要 ÷ 3"——合起来就是 × <span class="fr"><span>4</span><span>3</span></span>。这不是魔法，是"数一数"的必然结果。</p>
+    </div>
+
+    <h3 style="margin-top:28px">结果会变大还是变小？<span class="en">Estimate First</span></h3>
+    <table>
+      <tr><th>运算</th><th>当另一个因数/除数…</th><th>结果</th><th>例子</th></tr>
+      <tr><td rowspan="2"><b>乘法</b></td><td>大于 1</td><td>变大</td><td>8 × <span style="white-space:nowrap">3/2</span> = 12</td></tr>
+      <tr><td>小于 1</td><td><b>变小</b></td><td>8 × 1/2 = 4</td></tr>
+      <tr><td rowspan="2"><b>除法</b></td><td>大于 1</td><td>变小</td><td>8 ÷ 2 = 4</td></tr>
+      <tr><td>小于 1</td><td><b>变大</b></td><td>8 ÷ 1/2 = 16</td></tr>
+    </table>
+    <p class="sub" style="margin-top:10px">算之前先估一估"变大还是变小"，是最好的检错习惯。</p>
+  </section>
+
+  <!-- ============ 表达 ============ -->
+  <section id="explain">
+    <h2>🗣️ 表达数学<span class="en">Explain It</span></h2>
+    <div class="grid2">
+      <div class="ask"><span class="who">说一说 · Explain</span>
+        <p>"½ × ⅓ 为什么比 ½ 和 ⅓ 都小？用面积模型说明。"</p>
+        <p>"6 ÷ ½ 是 3 还是 12？用'里面有几个'解释。"</p></div>
+      <div class="ask"><span class="who">辨一辨 · Critique</span>
+        <p>"小明说乘法总让数变大，所以 ½ × 8 &gt; 8。他错在哪里？"</p>
+        <p>"小红算 ⅔ ÷ ⅙ 时把 ⅔ 颠倒成了 3⁄2。应该颠倒哪一个？为什么？"</p></div>
+    </div>
+  </section>
+
+  <!-- ============ 运用 ============ -->
+  <section id="apply">
+    <h2>🧩 运用数学<span class="en">Apply It</span></h2>
+    <h3>生活中的分数乘除</h3>
+    <div class="grid3">
+      <div class="card"><p>🍰 食谱做 ½ 份：需要 ¾ 杯糖的一半，¾ × ½ = ⅜ 杯。</p></div>
+      <div class="card"><p>🎀 3 米彩带，每个蝴蝶结用 ¾ 米，能做几个？3 ÷ ¾ = 4 个。</p></div>
+      <div class="card"><p>🚰 每次喝 ¼ 升水，2 升水够喝几次？2 ÷ ¼ = 8 次。</p></div>
+    </div>
+
+    <h3 style="margin-top:28px">快速自测<span class="en">Quick Check</span></h3>
+    <div class="card" id="quiz">
+      <div class="q" data-a="1">
+        <p><b>1.</b> ⅔ × ¾ = ?</p>
+        <button>6⁄7</button><button>½</button><button>8⁄9</button>
+        <div class="fb"></div>
+      </div>
+      <div class="q" data-a="2">
+        <p><b>2.</b> 4 ÷ ⅓ = ?</p>
+        <button>4⁄3</button><button>⅓</button><button>12</button>
+        <div class="fb"></div>
+      </div>
+      <div class="q" data-a="0">
+        <p><b>3.</b> ⅚ ÷ 5⁄12 = ?</p>
+        <button>2</button><button>25⁄72</button><button>½</button>
+        <div class="fb"></div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:28px">继续学习</h3>
+    <div class="res">
+      <div class="info"><b>回到分数专题</b>
+        <p>四站完成！回顾学习地图，或挑战英文课程里的完整章节。</p></div>
+      <a class="btn" href="index.html">回到专题首页 →</a>
+    </div>
+    <div class="res">
+      <div class="info"><b>IXL 技能练习</b>
+        <p>搜索技能：Multiply fractions · Divide fractions · Multiply and divide mixed numbers</p></div>
+      <a class="btn alt" href="https://www.ixl.com/math" target="_blank" rel="noopener">前往 IXL →</a>
+    </div>
+  </section>
+</div>
+
+<footer><a href="index.html">分数专题</a> · <a href="../index.html">数学核心概念库</a> · Joy Family Learning ✨</footer>
+
+<script>
+const svgNS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent){const e=document.createElementNS(svgNS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;}
+const TEAL='#087f79',TEAL_A='rgba(8,127,121,.45)',ORANGE='#f07846',ORANGE_A='rgba(240,120,70,.45)',PURPLE='#5a4a9e',INK='#172c3a';
+function gcd(a,b){return b?gcd(b,a%b):a;}
+
+// ---------- 面积模型乘法 ----------
+function areaModel(){
+  const an=Math.min(10,Math.max(0,+document.getElementById('am-a-num').value||0));
+  const ad=Math.min(10,Math.max(1,+document.getElementById('am-a-den').value||1));
+  const bn=Math.min(10,Math.max(0,+document.getElementById('am-b-num').value||0));
+  const bd=Math.min(10,Math.max(1,+document.getElementById('am-b-den').value||1));
+  const svg=document.getElementById('am-svg');svg.innerHTML='';
+  const S=260,x0=60,y0=36;
+  // 竖条 A（列）
+  for(let i=0;i<ad;i++)
+    el('rect',{x:x0+i*S/ad,y:y0,width:S/ad,height:S,fill:i<Math.min(an,ad)?TEAL_A:'#fff',stroke:'none'},svg);
+  // 横条 B（行）
+  for(let j=0;j<bd;j++)
+    el('rect',{x:x0,y:y0+j*S/bd,width:S,height:S/bd,fill:j<Math.min(bn,bd)?ORANGE_A:'none',stroke:'none'},svg);
+  // 重叠加深
+  for(let i=0;i<Math.min(an,ad);i++)for(let j=0;j<Math.min(bn,bd);j++)
+    el('rect',{x:x0+i*S/ad,y:y0+j*S/bd,width:S/ad,height:S/bd,fill:PURPLE,opacity:.55},svg);
+  // 网格线
+  for(let i=0;i<=ad;i++)el('line',{x1:x0+i*S/ad,y1:y0,x2:x0+i*S/ad,y2:y0+S,stroke:INK,'stroke-width':1},svg);
+  for(let j=0;j<=bd;j++)el('line',{x1:x0,y1:y0+j*S/bd,x2:x0+S,y2:y0+j*S/bd,stroke:INK,'stroke-width':1},svg);
+  el('rect',{x:x0,y:y0,width:S,height:S,fill:'none',stroke:INK,'stroke-width':2.5},svg);
+  // 标注
+  el('text',{x:x0+S/2,y:20,'text-anchor':'middle','font-size':14,'font-weight':900,fill:TEAL},svg).textContent=`A = ${an}/${ad}（竖着取）`;
+  el('text',{x:x0+S+22,y:y0+S/2,'font-size':14,'font-weight':900,fill:ORANGE,transform:`rotate(90 ${x0+S+22} ${y0+S/2})`,'text-anchor':'middle'},svg).textContent=`B = ${bn}/${bd}（横着取）`;
+  // 结果说明
+  const pn=an*bn,pd=ad*bd,g=gcd(pn,pd)||1;
+  el('text',{x:x0+S+70,y:y0+70,'font-size':14,'font-weight':800,fill:INK},svg).textContent=`小格总数 = ${ad} × ${bd} = ${pd}`;
+  el('text',{x:x0+S+70,y:y0+100,'font-size':14,'font-weight':800,fill:PURPLE},svg).textContent=`深色格子 = ${an} × ${bn} = ${pn}`;
+  const frac=(n,d)=>`<span class="fr big"><span>${n}</span><span>${d}</span></span>`;
+  document.getElementById('am-readout').innerHTML=
+    `${frac(an,ad)} × ${frac(bn,bd)} = ${frac(pn,pd)}${g>1?` = ${frac(pn/g,pd/g)}`:''}`;
+  document.getElementById('am-note').textContent=
+    an>ad||bn>bd?'提示：这个模型演示不超过 1 的分数效果最好。':
+    '深色面积 ÷ 整个正方形 = 乘积。分母相乘是小格总数，分子相乘是深色格数。';
+}
+['am-a-num','am-a-den','am-b-num','am-b-den'].forEach(id=>document.getElementById(id).addEventListener('input',areaModel));
+areaModel();
+
+// ---------- 除法：里面有几个 ----------
+function divModel(){
+  const n=Math.min(6,Math.max(1,+document.getElementById('dv-whole').value||1));
+  const d=Math.min(12,Math.max(2,+document.getElementById('dv-den').value||2));
+  const svg=document.getElementById('dv-svg');svg.innerHTML='';
+  const x0=30,w=580,h=46,y=60,uw=w/n;
+  el('text',{x:x0,y:30,'font-size':13,'font-weight':800,fill:INK},svg).textContent=`${n} 个整体，每个切成 ${d} 份（每份是 1/${d}）：`;
+  let cnt=0;
+  const colors=[TEAL,ORANGE,'#7962cb','#c08a2d'];
+  for(let u=0;u<n;u++){
+    for(let i=0;i<d;i++){
+      el('rect',{x:x0+u*uw+i*uw/d,y,width:uw/d,height:h,fill:colors[cnt%4],opacity:.8,stroke:'#fff','stroke-width':1.2},svg);
+      cnt++;
+    }
+    el('rect',{x:x0+u*uw,y,width:uw,height:h,fill:'none',stroke:INK,'stroke-width':2.5},svg);
+    el('text',{x:x0+u*uw+uw/2,y:y+h+22,'text-anchor':'middle','font-size':12,'font-weight':800,fill:INK},svg).textContent=`1 = ${d}/${d}`;
+  }
+  el('text',{x:x0,y:y+h+54,'font-size':14,'font-weight':900,fill:INK},svg).textContent=`一共数出 ${n} × ${d} = ${n*d} 个 1/${d}`;
+  document.getElementById('dv-readout').innerHTML=
+    `${n} ÷ <span class="fr big"><span>1</span><span>${d}</span></span> = ${n} × ${d} = <b style="font-size:1.3rem">${n*d}</b>`;
+  document.getElementById('dv-note').textContent=`除以 1/${d} 的效果 = 乘 ${d}。这就是"除以分数 = 乘倒数"的来历。`;
+}
+['dv-whole','dv-den'].forEach(id=>document.getElementById(id).addEventListener('input',divModel));
+divModel();
+
+// ---------- 快速自测 ----------
+document.querySelectorAll('#quiz .q').forEach(q=>{
+  const ans=+q.dataset.a,btns=q.querySelectorAll('button'),fb=q.querySelector('.fb');
+  btns.forEach((b,i)=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('right','wrong'));
+    if(i===ans){b.classList.add('right');fb.textContent='✅ 对了！';fb.style.color='var(--teal)';}
+    else{b.classList.add('wrong');fb.textContent='再想想：乘法直接相乘并约分；除法先乘倒数。';fb.style.color='var(--orange)';}
+  }));
+});
+</script>
+</body>
+</html>

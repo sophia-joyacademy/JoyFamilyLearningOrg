@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="分数加减：同分母直接加，异分母先通分。用分数条看见为什么要通分，再扩展到带分数加减。配互动模拟器与引导问题。">
+  <title>分数加减 · 分数 Fractions | 数学核心概念库</title>
+  <link rel="stylesheet" href="../concepts.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="brand-icon">∑</span> 数学核心概念库 · LEARN BY CONCEPT</a>
+  <nav class="pagenav">
+    <a href="index.html">← 分数专题</a>
+    <a href="#see">看见</a>
+    <a href="#understand">理解</a>
+    <a href="#explain">表达</a>
+    <a href="#apply">运用</a>
+    <a href="multiply-divide.html">下一站 →</a>
+  </nav>
+</div></header>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">分数 Fractions · 第 3 站</span>
+    <h1>分数加减 <span>Addition &amp; Subtraction</span></h1>
+    <p class="lead">加减的本质是<b>数一数同样的单位</b>。3 个苹果 + 2 个苹果 = 5 个苹果；3 个 <span class="fr"><span>1</span><span>8</span></span> + 2 个 <span class="fr"><span>1</span><span>8</span></span> = 5 个 <span class="fr"><span>1</span><span>8</span></span>。分母不同？先<b>通分</b>，把单位变成一样的，再数。</p>
+  </header>
+
+  <!-- ============ 看见 ============ -->
+  <section id="see">
+    <h2>👀 看见数学<span class="en">See It</span></h2>
+    <p class="sub">输入两个分数，选择加或减，点"演示"，看分数条如何一步步<b>通分、合并</b>。</p>
+    <div class="explorer">
+      <div class="card">
+        <svg id="as-svg" viewBox="0 0 640 300" width="100%" role="img" aria-label="分数加减的分数条演示"></svg>
+      </div>
+      <div class="card">
+        <div style="display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap">
+          <div><label>分数 A</label>
+            <div style="display:flex;gap:6px;align-items:center">
+              <input type="number" id="as-a-num" min="0" max="12" value="1" style="width:70px"><span class="big">/</span>
+              <input type="number" id="as-a-den" min="1" max="12" value="2" style="width:70px">
+            </div></div>
+          <div><label>运算</label>
+            <select id="as-op" style="width:80px"><option value="+">＋</option><option value="-">−</option></select></div>
+          <div><label>分数 B</label>
+            <div style="display:flex;gap:6px;align-items:center">
+              <input type="number" id="as-b-num" min="0" max="12" value="1" style="width:70px"><span class="big">/</span>
+              <input type="number" id="as-b-den" min="1" max="12" value="3" style="width:70px">
+            </div></div>
+        </div>
+        <button id="as-go" class="on" style="margin-top:14px">演示 Show Me</button>
+        <div class="readout" id="as-readout"></div>
+        <ol class="steps" id="as-steps"></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 理解 ============ -->
+  <section id="understand">
+    <h2>💡 理解数学<span class="en">Understand It</span></h2>
+
+    <div class="grid2">
+      <div class="card"><span class="tag t">同分母 Same Denominator</span>
+        <p>单位相同，直接数分子，分母不变：</p>
+        <p class="big" style="color:var(--ink)"><span class="fr"><span>3</span><span>8</span></span> + <span class="fr"><span>2</span><span>8</span></span> = <span class="fr"><span>5</span><span>8</span></span></p>
+        <p>规则：<b>a/c + b/c = (a+b)/c</b>。千万不要把分母也相加——单位本身不会变多！</p></div>
+      <div class="card"><span class="tag o">异分母 Unlike Denominators</span>
+        <p>½ 和 ⅓ 的"份"大小不同，不能直接数。先找<b>最小公分母 LCD</b>（分母的最小公倍数），把两个分数都改写成等值分数：</p>
+        <p class="big" style="color:var(--ink)"><span class="fr"><span>1</span><span>2</span></span> + <span class="fr"><span>1</span><span>3</span></span> = <span class="fr"><span>3</span><span>6</span></span> + <span class="fr"><span>2</span><span>6</span></span> = <span class="fr"><span>5</span><span>6</span></span></p></div>
+    </div>
+
+    <h3 style="margin-top:28px">四步法</h3>
+    <ol class="steps">
+      <li><b>看分母</b>：相同就直接到第 3 步。</li>
+      <li><b>通分</b>：找 LCD，把两个分数都变成等值分数（第 2 站的技能！）。</li>
+      <li><b>加减分子</b>：分母保持不变。</li>
+      <li><b>化简</b>：结果化成最简分数；假分数可写成带分数。</li>
+    </ol>
+
+    <h3 style="margin-top:28px">带分数加减<span class="en">Mixed Numbers</span></h3>
+    <div class="grid2">
+      <div class="card"><span class="tag t">方法一：化成假分数</span>
+        <p>2½ + 1⅔ = <span class="fr"><span>5</span><span>2</span></span> + <span class="fr"><span>5</span><span>3</span></span> = <span class="fr"><span>15</span><span>6</span></span> + <span class="fr"><span>10</span><span>6</span></span> = <span class="fr"><span>25</span><span>6</span></span> = 4<span class="fr"><span>1</span><span>6</span></span></p>
+        <p>思路统一，不容易出错，数大时计算量稍大。</p></div>
+      <div class="card"><span class="tag o">方法二：整数、分数分开算</span>
+        <p>2½ + 1⅔ = (2+1) + (½+⅔) = 3 + <span class="fr"><span>7</span><span>6</span></span> = 3 + 1<span class="fr"><span>1</span><span>6</span></span> = 4<span class="fr"><span>1</span><span>6</span></span></p>
+        <p>心算快；减法不够减时要向整数"借 1"（如 3¼ − 1¾：¼ 不够减 ¾，借 1 变 2 <span class="fr"><span>5</span><span>4</span></span>）。</p></div>
+    </div>
+  </section>
+
+  <!-- ============ 表达 ============ -->
+  <section id="explain">
+    <h2>🗣️ 表达数学<span class="en">Explain It</span></h2>
+    <div class="grid2">
+      <div class="ask"><span class="who">说一说 · Explain</span>
+        <p>"为什么 ⅜ + ⅜ 的分母还是 8，不是 16？"</p>
+        <p>"½ + ⅓ 为什么必须通分？不通分会怎样？用分数条解释。"</p></div>
+      <div class="ask"><span class="who">辨一辨 · Critique</span>
+        <p>"小明算 ½ + ⅓ = 2⁄5。先用估算指出不对：½ + ⅓ 一定比 ½ 大，而 2⁄5 比 ½ 小。"</p>
+        <p>"3¼ − 1¾，小红直接算 ¼ − ¾ 卡住了。她可以怎么办？（两种方法）"</p></div>
+    </div>
+  </section>
+
+  <!-- ============ 运用 ============ -->
+  <section id="apply">
+    <h2>🧩 运用数学<span class="en">Apply It</span></h2>
+    <h3>生活中的分数加减</h3>
+    <div class="grid3">
+      <div class="card"><p>🧁 食谱要 ¾ 杯面粉和 ½ 杯糖，一共要多少杯干料？（¾ + ½ = 1¼ 杯）</p></div>
+      <div class="card"><p>🏃 跑步目标 2 英里，已跑 1⅜ 英里，还差多少？（2 − 1⅜ = ⅝ 英里）</p></div>
+      <div class="card"><p>🕐 练琴 ½ 小时 + 阅读 ¾ 小时，共 1¼ 小时。</p></div>
+    </div>
+
+    <h3 style="margin-top:28px">快速自测<span class="en">Quick Check</span></h3>
+    <div class="card" id="quiz">
+      <div class="q" data-a="2">
+        <p><b>1.</b> ⅖ + ⅕ = ?</p>
+        <button>3⁄10</button><button>2⁄25</button><button>3⁄5</button>
+        <div class="fb"></div>
+      </div>
+      <div class="q" data-a="0">
+        <p><b>2.</b> ⅚ − ½ = ?</p>
+        <button>⅓</button><button>4⁄4</button><button>⅔</button>
+        <div class="fb"></div>
+      </div>
+      <div class="q" data-a="1">
+        <p><b>3.</b> 1⅓ + 2½ = ?</p>
+        <button>3⅖</button><button>3⅚</button><button>4⅙</button>
+        <div class="fb"></div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:28px">继续学习</h3>
+    <div class="res">
+      <div class="info"><b>下一站：分数乘除</b>
+        <p>用面积模型看见"分数乘分数"，理解为什么除以分数等于乘倒数。</p></div>
+      <a class="btn" href="multiply-divide.html">进入第 4 站 →</a>
+    </div>
+    <div class="res">
+      <div class="info"><b>IXL 技能练习</b>
+        <p>搜索技能：Add and subtract fractions · Add and subtract mixed numbers</p></div>
+      <a class="btn alt" href="https://www.ixl.com/math" target="_blank" rel="noopener">前往 IXL →</a>
+    </div>
+  </section>
+</div>
+
+<footer><a href="index.html">分数专题</a> · <a href="../index.html">数学核心概念库</a> · Joy Family Learning ✨</footer>
+
+<script>
+const svgNS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent){const e=document.createElementNS(svgNS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;}
+const TEAL='#087f79',TEAL_L='#e3f5f0',ORANGE='#f07846',ORANGE_L='#fff0e6',PURPLE='#7962cb',INK='#172c3a';
+function gcd(a,b){return b?gcd(b,a%b):a;}
+
+const X0=90,W=520,H=34;
+function bar(svg,y,units,subDen,den,filled,color,label,fill2){
+  // units: 整条代表几个1；subDen: 每个1切几份；den: 原分母粗线；filled: 涂色小格数
+  const uw=W/units;
+  for(let u=0;u<units;u++){
+    for(let i=0;i<subDen;i++){
+      const idx=u*subDen+i;
+      el('rect',{x:X0+u*uw+i*uw/subDen,y,width:uw/subDen,height:H,
+        fill:idx<filled?color:(fill2&&idx<fill2.upto?fill2.color:'#f2f5f1'),stroke:INK,'stroke-width':.6},svg);
+    }
+    if(den)for(let i=0;i<=den;i++)
+      el('line',{x1:X0+u*uw+i*uw/den,y1:y,x2:X0+u*uw+i*uw/den,y2:y+H,stroke:INK,'stroke-width':1.8},svg);
+    el('rect',{x:X0+u*uw,y,width:uw,height:H,fill:'none',stroke:INK,'stroke-width':2.4},svg);
+  }
+  el('text',{x:X0-10,y:y+H/2+5,'text-anchor':'end','font-size':13,'font-weight':900,fill:color},svg).textContent=label;
+}
+
+function initial(){
+  const an=+document.getElementById('as-a-num').value||0,ad=Math.max(1,+document.getElementById('as-a-den').value||1);
+  const bn=+document.getElementById('as-b-num').value||0,bd=Math.max(1,+document.getElementById('as-b-den').value||1);
+  const svg=document.getElementById('as-svg');svg.innerHTML='';
+  el('text',{x:X0,y:26,'font-size':13,'font-weight':800,fill:INK},svg).textContent='两个分数，各用各的"份"：';
+  const units=Math.max(1,Math.ceil(an/ad),Math.ceil(bn/bd));
+  bar(svg,42,units,ad,ad,an,TEAL,`A ${an}/${ad}`);
+  bar(svg,122,units,bd,bd,bn,ORANGE,`B ${bn}/${bd}`);
+  document.getElementById('as-readout').textContent='';
+  document.getElementById('as-steps').innerHTML='';
+  return{an,ad,bn,bd,units};
+}
+
+function demo(){
+  const an=+document.getElementById('as-a-num').value||0,ad=Math.max(1,+document.getElementById('as-a-den').value||1);
+  const bn=+document.getElementById('as-b-num').value||0,bd=Math.max(1,+document.getElementById('as-b-den').value||1);
+  const op=document.getElementById('as-op').value;
+  const lcd=ad*bd/gcd(ad,bd);
+  const a2=an*lcd/ad,b2=bn*lcd/bd;
+  const steps=document.getElementById('as-steps'),readout=document.getElementById('as-readout');
+  if(op==='-'&&a2<b2){
+    readout.innerHTML='<span style="color:var(--orange)">A 比 B 小，结果是负数。先试试让 A ≥ B 吧！</span>';
+    steps.innerHTML='';return;
+  }
+  const rn=op==='+'?a2+b2:a2-b2;
+  const g=gcd(rn,lcd)||1,sn=rn/g,sd=lcd/g;
+  const whole=Math.floor(sn/sd),rem=sn%sd;
+  const svg=document.getElementById('as-svg');svg.innerHTML='';
+  const units=Math.max(1,Math.ceil(Math.max(an/ad,bn/bd,rn/lcd)));
+  el('text',{x:X0,y:26,'font-size':13,'font-weight':800,fill:INK},svg).textContent=`第 1 步：通分到 LCD = ${lcd}，两条的"份"一样大了`;
+  bar(svg,42,units,lcd,ad,a2,TEAL,`A ${a2}/${lcd}`);
+  bar(svg,122,units,lcd,bd,b2,ORANGE,`B ${b2}/${lcd}`);
+  el('text',{x:X0,y:206,'font-size':13,'font-weight':800,fill:INK},svg).textContent=
+    op==='+'?'第 2 步：接在一起数（青色 + 橙色）':'第 2 步：从 A 中去掉 B 的部分';
+  if(op==='+')bar(svg,218,units,lcd,null,a2,TEAL,`= ${rn}/${lcd}`,{upto:rn,color:ORANGE});
+  else bar(svg,218,units,lcd,null,rn,PURPLE,`= ${rn}/${lcd}`);
+  const frac=(n,d)=>`<span class="fr big"><span>${n}</span><span>${d}</span></span>`;
+  readout.innerHTML=`${frac(an,ad)} ${op} ${frac(bn,bd)} = ${frac(rn,lcd)}`+
+    (g>1||whole>0?` = ${whole>0?`<b style="font-size:1.2rem">${whole}</b>`:''}${rem?frac(rem,sd):''}${whole>0&&!rem?'':''}`:'');
+  steps.innerHTML=
+    (ad===bd?`<li>分母相同（${ad}），单位一样，直接数。</li>`
+      :`<li>通分：LCD(${ad}, ${bd}) = <b>${lcd}</b>；${an}/${ad} = ${a2}/${lcd}，${bn}/${bd} = ${b2}/${lcd}</li>`)+
+    `<li>${op==='+'?'加':'减'}分子：${a2} ${op} ${b2} = <b>${rn}</b>，分母不变（${lcd}）。</li>`+
+    `<li>${g>1?`化简：同除以 ${g}，得 <b>${sn}/${sd}</b>。`:'已是最简分数。'}${whole>0?` 写成带分数：<b>${whole}${rem?` ${rem}/${sd}`:''}</b>。`:''}</li>`;
+}
+document.getElementById('as-go').addEventListener('click',demo);
+['as-a-num','as-a-den','as-b-num','as-b-den','as-op'].forEach(id=>
+  document.getElementById(id).addEventListener('input',initial));
+initial();
+
+// ---------- 快速自测 ----------
+document.querySelectorAll('#quiz .q').forEach(q=>{
+  const ans=+q.dataset.a,btns=q.querySelectorAll('button'),fb=q.querySelector('.fb');
+  btns.forEach((b,i)=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('right','wrong'));
+    if(i===ans){b.classList.add('right');fb.textContent='✅ 对了！';fb.style.color='var(--teal)';}
+    else{b.classList.add('wrong');fb.textContent='再想想：先通分，再加减分子，最后化简。';fb.style.color='var(--orange)';}
+  }));
+});
+</script>
+</body>
+</html>
