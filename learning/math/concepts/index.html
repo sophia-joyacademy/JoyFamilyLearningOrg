@@ -3,116 +3,81 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="数学核心概念库 · Math Concept Library：跨年级、跨课程，按数学概念查找讲解、互动模拟器与引导问题。首个专题：分数 Fractions。">
-  <title>数学核心概念库 · Learn by Concept | Joy Family Learning</title>
-  <link rel="stylesheet" href="concepts.css">
+  <meta name="description" content="数学核心概念库 · Math Concept Library：按数学概念组织的开放教学资源库。12 个核心概念专题，讲解、互动模拟器与引导问题。">
+  <title>数学核心概念库 · Math Concept Library | Joy Family Learning</title>
+  <link rel="stylesheet" href="ui.css">
 </head>
 <body>
-<header class="topbar"><div class="wrap">
-  <a class="brand" href="../../index.html"><span class="brand-icon">∑</span> JOY FAMILY LEARNING · 数学天地</a>
-  <nav class="pagenav">
-    <a href="../en/index.html">Learn by Course · 按课程学习</a>
-    <a href="../../index.html">← 亲子数学天地</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../index.html"><span class="brand-mark">∑</span> 数学天地</a>
+    <nav class="topnav">
+      <a href="../../index.html">数学天地</a>
+      <a href="../en/index.html">系统课程</a>
+      <a href="index.html" class="active" aria-current="page">核心概念</a>
+      <a href="fractions/index.html#directory">学习地图</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+  <nav class="crumbs" aria-label="面包屑">
+    <a href="../../index.html">数学天地</a><span class="sep">/</span><span class="cur">核心概念</span>
   </nav>
-</div></header>
 
-<div class="wrap">
-  <header class="hero">
-    <span class="eyebrow">Learn by Concept · 按概念学习</span>
-    <h1>数学核心概念库 <span>Math Concept Library</span></h1>
-    <p class="lead">跨年级、跨课程，按<b>数学概念</b>查找讲解、互动模拟器、数学模型和引导问题。无论孩子在哪个年级，都可以从这里找到某个概念的完整学习路径——理解概念靠这里，技能练习交给 IXL。</p>
-  </header>
+  <h1>数学核心概念库<span class="en">Math Concept Library</span></h1>
+  <p class="page-sub">按<b>数学概念</b>组织的开放教学资源库：每个专题提供概念讲解、互动模拟器、数学模型与引导问题，帮助孩子看见数学、理解数学、表达数学、运用数学。概念教学在这里，技能练习交给 IXL。</p>
+  <p class="page-stats" id="lib-stats"></p>
 
-  <section id="philosophy">
-    <h2>我们的教学理念<span class="en">Our Philosophy</span></h2>
-    <p class="sub">每个概念专题都按同一条路径展开，帮助孩子真正建立概念，而不是只记住步骤。</p>
-    <div class="phil">
-      <div class="step"><span class="ico">👀</span><h3>看见数学</h3><span class="en">See Mathematics</span><p>用面积模型、数轴、分数条等直观模型，先"看见"概念。</p></div>
-      <div class="step"><span class="ico">💡</span><h3>理解数学</h3><span class="en">Understand Mathematics</span><p>弄清"为什么"，把规则建立在意义之上。</p></div>
-      <div class="step"><span class="ico">🗣️</span><h3>表达数学</h3><span class="en">Explain Mathematics</span><p>用自己的话说出想法，回答引导问题，教别人一遍。</p></div>
-      <div class="step"><span class="ico">🧩</span><h3>运用数学</h3><span class="en">Apply Mathematics</span><p>在生活情境和新问题中使用概念，再到 IXL 巩固技能。</p></div>
-    </div>
-  </section>
+  <div class="topic-list" id="topic-list"></div>
 
-  <section id="topics">
-    <h2>概念专题<span class="en">Concept Topics</span></h2>
-    <p class="sub">首个完整专题是<b>分数 Fractions</b>，其余专题正在陆续建设中。</p>
+  <section style="margin-top:36px">
+    <h2>如何使用<span class="en">How to Use</span></h2>
     <div class="grid3">
-      <a class="topic" href="fractions/index.html">
-        <span class="tag t">首发专题 · Now Available</span>
-        <h2 style="margin-top:10px">分数</h2>
-        <div class="en-name">Fractions</div>
-        <p>分数的意义、等值与比较、加减、乘除。覆盖 3 年级到 Pre-Algebra 的完整概念路径，配有新开发的互动模拟器。</p>
-        <div class="chips"><span>意义与模型</span><span>等值 · 比较</span><span>加减</span><span>乘除</span></div>
-        <span class="go">进入分数专题 →</span>
-      </a>
-      <div class="topic soon">
-        <span class="tag g">筹备中 · Coming Soon</span>
-        <h2 style="margin-top:10px">位值与数感</h2>
-        <div class="en-name">Place Value &amp; Number Sense</div>
-        <p>十进制结构、读写比较、估算与四舍五入——一切运算的地基。</p>
-        <span class="go">敬请期待</span>
-      </div>
-      <div class="topic soon">
-        <span class="tag g">筹备中 · Coming Soon</span>
-        <h2 style="margin-top:10px">小数</h2>
-        <div class="en-name">Decimals</div>
-        <p>小数与分数、位值的联系，小数的比较与四则运算。</p>
-        <span class="go">敬请期待</span>
-      </div>
-      <div class="topic soon">
-        <span class="tag g">筹备中 · Coming Soon</span>
-        <h2 style="margin-top:10px">百分数</h2>
-        <div class="en-name">Percents</div>
-        <p>百分数与分数、小数的互化，折扣、增长率等生活应用。</p>
-        <span class="go">敬请期待</span>
-      </div>
-      <div class="topic soon">
-        <span class="tag g">筹备中 · Coming Soon</span>
-        <h2 style="margin-top:10px">比与比例</h2>
-        <div class="en-name">Ratio &amp; Proportion</div>
-        <p>比值、单位率与比例推理，配方、地图比例尺与缩放。</p>
-        <span class="go">敬请期待</span>
-      </div>
-      <div class="topic soon">
-        <span class="tag g">筹备中 · Coming Soon</span>
-        <h2 style="margin-top:10px">负数与整数</h2>
-        <div class="en-name">Negative Numbers &amp; Integers</div>
-        <p>数轴上的负数、绝对值与整数四则运算。</p>
-        <span class="go">敬请期待</span>
-      </div>
-      <div class="topic soon">
-        <span class="tag g">筹备中 · Coming Soon</span>
-        <h2 style="margin-top:10px">方程与等式思维</h2>
-        <div class="en-name">Equations &amp; Equality</div>
-        <p>等号的意义、天平模型与解一元一次方程。</p>
-        <span class="go">敬请期待</span>
-      </div>
+      <div class="card subtle"><h3>👩‍🏫 教师</h3>
+        <p style="margin:4px 0 0;color:var(--muted);font-size:14px">课堂屏幕共享直接演示互动模型；用引导问题组织讨论；按概念而非教材顺序查找资源。</p></div>
+      <div class="card subtle"><h3>👨‍👩‍👧 家长</h3>
+        <p style="margin:4px 0 0;color:var(--muted);font-size:14px">先自己走一遍「看见→理解」，再用引导问题陪孩子探索，让孩子自己说出发现。</p></div>
+      <div class="card subtle"><h3>🧒 学生</h3>
+        <p style="margin:4px 0 0;color:var(--muted);font-size:14px">按概念查漏补缺：先玩互动模型，再读讲解，能讲给别人听就算真懂了。</p></div>
     </div>
   </section>
+</main>
 
-  <section id="how-to-use">
-    <h2>如何使用概念库<span class="en">How to Use</span></h2>
-    <div class="grid3">
-      <div class="card"><span class="tag t">👩‍🏫 教师</span>
-        <p>课堂屏幕共享直接演示互动模型；用"引导问题"组织课堂讨论；按概念而非教材顺序查找资源。</p></div>
-      <div class="card"><span class="tag o">👨‍👩‍👧 家长</span>
-        <p>先自己走一遍"看见→理解"，再用引导问题陪孩子探索；不直接给答案，让孩子自己说出发现。</p></div>
-      <div class="card"><span class="tag p">🧒 学生</span>
-        <p>按概念查漏补缺：先玩互动模型，再读讲解，能讲给别人听就算真懂了，最后到 IXL 练习。</p></div>
-    </div>
-  </section>
+<footer class="footer">
+  数学核心概念库 · Math Concept Library · <a href="../../index.html">亲子数学天地</a> · Joy Family Learning
+</footer>
 
-  <section id="by-course">
-    <h2>想按课程学习？<span class="en">Prefer Learning by Course?</span></h2>
-    <div class="res">
-      <div class="info"><b>Learn by Course · 英文课程学习指南</b>
-        <p>Grade 5 Math · Pre-Algebra · Algebra 1 —— 按年级和章节系统学习（英文）。</p></div>
-      <a class="btn" href="../en/index.html">Open Course Guides →</a>
-    </div>
-  </section>
-</div>
-
-<footer>数学核心概念库 · Math Concept Library · <a href="../../index.html">亲子数学天地</a> · Joy Family Learning ✨</footer>
+<script src="concepts-data.js"></script>
+<script>
+(function(){
+  var list = document.getElementById('topic-list');
+  var readyCount = 0;
+  MATH_TOPICS.forEach(function(t){
+    var ready = t.status === 'ready';
+    if (ready) readyCount++;
+    var row = document.createElement(ready ? 'a' : 'div');
+    row.className = 'topic-row';
+    row.style.setProperty('--tcolor', t.color);
+    row.style.setProperty('--tcolor-text', t.text);
+    if (ready) { row.href = t.href; }
+    row.innerHTML =
+      '<div class="t-main">' +
+        '<div class="t-name">' + t.zh + '<span class="en">' + t.en + '</span></div>' +
+        '<div class="t-desc">' + t.desc + '</div>' +
+      '</div>' +
+      '<div class="t-act">' +
+        (ready ? '<span class="btn primary">进入专题 →</span>'
+               : '<span class="badge soon">建设中 · Coming Soon</span>') +
+      '</div>';
+    list.appendChild(row);
+  });
+  var st = fractionsStats();
+  document.getElementById('lib-stats').innerHTML =
+    '共 <b>' + MATH_TOPICS.length + '</b> 个核心概念专题 · 已开放 <b>' + readyCount + '</b> 个（分数：' +
+    st.modules + ' 个模块 · ' + st.concepts + ' 个核心概念） · 其余专题建设中';
+})();
+</script>
 </body>
 </html>
