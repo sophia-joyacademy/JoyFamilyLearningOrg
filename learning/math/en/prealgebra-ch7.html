@@ -13,7 +13,7 @@
     }
     *{box-sizing:border-box}
     body{margin:0;font-size:.95rem;color:var(--ink);line-height:1.55;background:radial-gradient(ellipse at 85% 8%,rgba(255,209,157,.2),transparent 32rem),var(--paper)}
-    .wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+    .wrap{width:min(700px,calc(100% - 40px));margin-inline:auto;container-type:inline-size}
     .topbar{padding:22px 0}
     .topbar .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
     .brand{display:flex;align-items:center;gap:10px;font-size:.94rem;font-weight:800;text-decoration:none;color:inherit}
@@ -92,7 +92,7 @@
     .lr td,.lr th{font-size:.85rem;padding:7px 10px}
     footer{padding:30px 0 50px;color:var(--muted);text-align:center}footer a{color:var(--teal);text-decoration:none}footer a:hover{text-decoration:underline}
     [hidden]{display:none!important}
-    @media(max-width:860px){.grid3,.grid2,.explorer{grid-template-columns:1fr}table{font-size:.85rem}.nrow{flex-direction:column}}
+    @container(max-width:700px){.grid3,.grid2,.explorer{grid-template-columns:1fr}table{font-size:.85rem}.nrow{flex-direction:column}}
   </style>
 <link rel="stylesheet" href="katex/katex.min.css">
 <script src="katex/katex.min.js"></script>

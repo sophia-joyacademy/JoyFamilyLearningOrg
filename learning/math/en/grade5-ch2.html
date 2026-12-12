@@ -13,7 +13,7 @@
     }
     *{box-sizing:border-box}
     body{margin:0;font-size:.95rem;color:var(--ink);line-height:1.55;background:radial-gradient(ellipse at 85% 8%,rgba(255,209,157,.2),transparent 32rem),var(--paper)}
-    .wrap{width:min(1280px,calc(100% - 40px));margin-inline:auto}
+    .wrap{width:min(700px,calc(100% - 40px));margin-inline:auto;container-type:inline-size}
     .topbar{padding:22px 0}
     .topbar .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
     .brand{display:flex;align-items:center;gap:10px;font-size:.94rem;font-weight:800;text-decoration:none;color:inherit}
@@ -83,7 +83,7 @@
     .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--purple);color:#fff;font-weight:850;display:grid;place-items:center;font-size:.85rem}
     input[type=text]{font:inherit;font-weight:800;padding:8px 12px;border:2px solid var(--line);border-radius:12px;width:100%;max-width:260px}
     .out{font-weight:850;color:var(--purple)}
-    @media(max-width:860px){.grid3,.grid2,.explorer{grid-template-columns:1fr}}
+    @container(max-width:700px){.grid3,.grid2,.explorer{grid-template-columns:1fr}}
     .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;font-weight:800;line-height:1.15}
     .fr span:first-child{border-bottom:2px solid currentColor;padding:0 5px}
     .big .fr,.big{font-size:1.25rem}

@@ -1,4 +1,6 @@
 /* Joy Family Learning · 数学核心概念库 Learn by Concept 共享样式 */
+@import url("../../../typography-zh.css");
+
 :root {
   --ink:#172c3a; --muted:#637681; --paper:#f7f8f2; --line:#e4ebe6;
   --teal:#087f79; --teal-light:#e3f5f0; --orange:#f07846; --orange-light:#fff0e6;
@@ -8,7 +10,7 @@
 }
 *{box-sizing:border-box}
 body{margin:0;font-size:.875rem;color:var(--ink);line-height:1.65;background:radial-gradient(ellipse at 85% 8%,rgba(255,209,157,.22),transparent 32rem),radial-gradient(ellipse at 5% 60%,rgba(121,98,203,.08),transparent 30rem),var(--paper)}
-.wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+.wrap{width:min(700px,calc(100% - 40px));margin-inline:auto}
 .topbar{padding:22px 0}
 .topbar .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
 .brand{display:flex;align-items:center;gap:10px;font-size:.94rem;font-weight:800;text-decoration:none;color:inherit}
@@ -109,11 +111,11 @@ footer{padding:30px 0 50px;color:var(--muted);text-align:center}
 footer a{color:var(--teal);text-decoration:none}
 footer a:hover{text-decoration:underline}
 /* 左侧总纲边栏布局 */
-.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:26px;align-items:start;margin-top:14px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:start;margin-top:14px}
 .layout .content>section:first-child{margin-top:0}
-.sidebar{position:sticky;top:16px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:16px 15px}
+.sidebar{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:16px 15px}
 .sidebar .sb-title{font-size:.7rem;font-weight:850;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;margin:0 0 7px}
-.sidebar ul{list-style:none;margin:0 0 16px;padding:0}
+.sidebar ul{display:flex;flex-wrap:wrap;gap:4px;list-style:none;margin:0 0 16px;padding:0}
 .sidebar ul:last-child{margin-bottom:0}
 .sidebar li{margin:2px 0}
 .sidebar a{display:block;text-decoration:none;color:var(--ink);font-weight:700;font-size:.8rem;padding:5px 9px;border-radius:9px;line-height:1.4}
@@ -121,5 +123,5 @@ footer a:hover{text-decoration:underline}
 .sidebar a.cur{background:var(--teal);color:#fff}
 .sidebar a .sb-en{display:block;font-size:.68rem;font-weight:700;opacity:.65}
 [hidden]{display:none!important}
-@media(max-width:900px){.grid3,.grid4,.phil{grid-template-columns:1fr 1fr}.layout{grid-template-columns:1fr}.sidebar{position:static}}
+@media(max-width:900px){.grid3,.grid4,.phil{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.grid2,.grid3,.grid4,.phil,.explorer{grid-template-columns:1fr}table{font-size:.8rem}}

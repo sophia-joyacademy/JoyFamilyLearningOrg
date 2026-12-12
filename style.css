@@ -1,6 +1,8 @@
 /* ===== Joy Family Learning / 美嘉河畔书房 — Shared Stylesheet =====
    Unified with the Joy Academy Online (joyacademy.online) design system. */
 
+@import url("typography-zh.css");
+
 :root {
   --navy:   #1B3A6B;
   --blue:   #2980B9;
@@ -153,7 +155,7 @@ nav ul li a.active {
 
 /* ===== 主内容区 ===== */
 .container {
-  max-width: 860px;
+  max-width: calc(700px + 3rem);
   margin: 0 auto;
   padding: 2.5rem 1.5rem 4rem;
 }

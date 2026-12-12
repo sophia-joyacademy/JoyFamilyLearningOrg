@@ -1,4 +1,5 @@
 @charset "UTF-8";
+@import url("../../../typography-zh.css");
 /* ============================================================
    Joy Family Learning · 数学天地 设计系统 Design System
    白底 · 扁平 · 专业 · 高信息密度
@@ -16,7 +17,6 @@
   --radius:8px;
   --radius-sm:6px;
   --topbar-h:60px;
-  --sidenav-w:210px;
   --maxw:1200px;
   /* 字体 */
   --font:Inter,-apple-system,"Segoe UI",Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
@@ -40,8 +40,8 @@ img,svg{max-width:100%}
 .topnav a.active{color:var(--brand);background:#E6F2F1}
 
 /* ---------- 页面容器与布局 ---------- */
-.page{max-width:var(--maxw);margin:0 auto;padding:24px 20px 56px}
-.shell{display:grid;grid-template-columns:var(--sidenav-w) minmax(0,1fr);gap:28px;align-items:start}
+.page{max-width:740px;margin:0 auto;padding:24px 20px 56px}
+.shell{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:start}
 
 /* ---------- 面包屑 ---------- */
 .crumbs{font-size:13px;color:var(--muted);margin:0 0 14px}
@@ -61,7 +61,7 @@ h3{font-size:16px;font-weight:700;margin:0 0 6px}
 .page-stats b{color:var(--ink)}
 
 /* ---------- 左侧导航 ---------- */
-.sidenav{position:sticky;top:calc(var(--topbar-h) + 16px);border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);overflow:hidden}
+.sidenav{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);overflow:hidden}
 .sidenav .sn-head{font-size:12px;font-weight:700;letter-spacing:.05em;color:var(--muted);padding:12px 14px 6px;text-transform:uppercase}
 .sidenav ul{list-style:none;margin:0 0 8px;padding:0}
 .sidenav li a{display:flex;align-items:center;gap:8px;padding:7px 14px;font-size:13.5px;font-weight:600;color:var(--ink);border-left:3px solid transparent}
@@ -167,14 +167,14 @@ th{background:var(--bg2);font-size:12.5px;color:var(--muted);font-weight:700}
 /* ---------- 页脚 ---------- */
 .footer{border-top:1px solid var(--line);margin-top:40px;padding:20px;text-align:center;font-size:13px;color:var(--muted)}
 
+/* ---------- 知识目录导航 ---------- */
+.sidenav ul{display:flex;flex-wrap:wrap;gap:2px;padding:4px 8px 10px}
+.sidenav li a{border-left:none;border-radius:var(--radius-sm);padding:5px 10px}
+.sidenav li a.cur{box-shadow:inset 0 0 0 1px var(--tcolor,var(--brand))}
+
 /* ---------- 响应式 ---------- */
 .nav-toggle{display:none}
-@media(max-width:920px){
-  .shell{grid-template-columns:1fr}
-  .sidenav{position:static}
-  .sidenav ul{display:flex;flex-wrap:wrap;gap:2px;padding:4px 8px 10px}
-  .sidenav li a{border-left:none;border-radius:var(--radius-sm);padding:5px 10px}
-  .sidenav li a.cur{box-shadow:inset 0 0 0 1px var(--tcolor,var(--brand))}
+@media(max-width:640px){
   .mod-grid,.grid3,.grid2{grid-template-columns:1fr}
   h1{font-size:24px}
   .topnav a{padding:6px 8px;font-size:13px}
