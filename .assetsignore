@@ -13,3 +13,6 @@ wrangler.jsonc
 wrangler.toml
 package.json
 package-lock.json
+
+# Local Codex context entry point
+/AGENTS.md

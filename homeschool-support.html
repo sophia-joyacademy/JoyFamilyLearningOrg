@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="美嘉河畔书房为在家学习的家庭提供开放的数学和英文资源，以及练习、进度反馈和家长指导。">
+  <title>在家学习陪跑 — 美嘉河畔书房</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .homeschool-support {
+      font-family: Inter, -apple-system, "Segoe UI", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+    .homeschool-support .hero h1 { font-size: clamp(24px, 3vw, 30px); }
+    .homeschool-support main h2 { font-size: 18px; }
+    .homeschool-support .mission-card h3 { font-family: inherit; font-size: 16px; }
+    .homeschool-points { padding-left: 1.4em; }
+    .homeschool-points li + li { margin-top: 0.45rem; }
+    .homeschool-questions dt { margin-top: 0.95rem; color: var(--navy); }
+    .homeschool-questions dd { margin: 0.15rem 0 0.75rem; }
+    .family-platforms { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .family-platforms .platform-phrases {
+      display: grid;
+      grid-template-columns: repeat(2, max-content);
+      justify-content: center;
+      gap: 0.15rem 1em;
+    }
+    @media (max-width: 700px) {
+      .homeschool-support { font-size: 15px; }
+      .family-platforms { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body class="homeschool-support">
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="logo.png" alt="美嘉河畔书房" class="nav-logo-img">
+      <span class="nav-logo-text">
+        <span class="nav-logo-name">美嘉河畔书房</span>
+        <span class="nav-logo-motto">柔和谦卑 · 静心学习 · 生命传承 · 做光做盐</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="菜单" aria-expanded="false"
+            onclick="var n=this.closest('nav');var o=n.classList.toggle('nav-open');this.setAttribute('aria-expanded',o)">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul>
+      <li><a href="index.html">首页</a></li>
+      <li><a href="parentchild.html">亲子在家学习</a></li>
+      <li><a href="homeschool-support.html" class="active" aria-current="page">在家学习陪跑</a></li>
+      <li><a href="kidsgroupclass.html">儿童小组学习</a></li>
+      <li><a href="resources.html">资源分享</a></li>
+      <li><a href="learning/index.html">亲子数学天地</a></li>
+      <li><a href="faq.html">常见问题</a></li>
+      <li><a href="ask.html">问问美嘉 <span class="ai-badge">AI</span></a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-text">
+    <h1>在家学习陪跑</h1>
+    <p class="subtitle">在家教育，不等于独自在家教育。</p>
+  </div>
+</div>
+
+<main class="container">
+  <section aria-labelledby="homeschool-strengths">
+    <h2 id="homeschool-strengths">在家教育的五大优势</h2>
+    <p>在家教育最大的优势，是有机会真正以孩子为中心。家庭可以根据孩子的成长需要，决定学什么、怎么学，也可以把学习放回真实的生活里。</p>
+    <ol class="homeschool-points">
+      <li><strong>个性化学习。</strong> 根据孩子的能力、兴趣和学习速度调整课程，让需要巩固的地方多一点时间，让有兴趣、有余力的地方学得更深。</li>
+      <li><strong>时间与空间的自由。</strong> 灵活安排学习，把旅行、自然观察、社区活动和日常生活变成真实的学习场景。</li>
+      <li><strong>深度学习与自主学习。</strong> 给孩子时间追问、尝试和修正，逐步学会自己提出问题、找资料、解释观点。</li>
+      <li><strong>亲子关系与家庭文化。</strong> 父母有更多机会了解孩子如何思考、在意什么，并在共同生活中实践家庭的价值观。</li>
+      <li><strong>全人教育与生命成长。</strong> 为品格、责任感、生活能力、兴趣特长和人生使命感留出成长空间。</li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="why-support">
+    <h2 id="why-support">在家教育的五大挑战</h2>
+    <p>家庭也要承担原本由学校承担的许多教育责任。各家的情况不同，下面五个问题可以帮助您判断自己最需要哪方面的支持。</p>
+    <dl class="homeschool-questions">
+      <dt><strong>1. 需要清楚的学习方向｜我到底该教什么？</strong></dt>
+      <dd>课程可以自由选择，家长也要决定这一阶段的目标、学习顺序和每天的节奏。缺少整体规划时，孩子可能每天都有内容可学，过了一段时间，却很难说清哪些目标已经达到、哪些应该接着学。</dd>
+      <dt><strong>2. 需要看得见的学习进展｜我的孩子真的学得好吗？</strong></dt>
+      <dd>家长既需要看孩子自己的进步，也需要参照同龄孩子这一阶段通常学习的内容和能力要求。定期评估能帮助家长发现知识漏洞，判断哪些基础需要巩固、哪些内容可以深入。</dd>
+      <dt><strong>3. 专业教学要求越来越高｜孩子越大，我越不知道怎么教。</strong></dt>
+      <dd>高年级数学、原版英文和科学越来越需要专业的教学方法。数学尤其需要同时看理解、应用和计算。孩子会按例题通分，还要能解释为什么要通分，并在新情境里判断该用什么运算。我们也观察到，计算不熟练的孩子到了比例、方程和多步骤应用题，常在中间运算上花更多时间，有时思路正确，结果仍会算错。</dd>
+      <dt><strong>4. 学习习惯和亲子关系容易拉扯｜为什么每天都要我催？</strong></dt>
+      <dd>父母同时承担家长和老师的角色。长期提醒、检查和纠错容易让双方疲惫。清楚的日常安排和适当的外部反馈，可以帮助孩子逐步承担学习责任，也给亲子关系留出空间。</dd>
+      <dt><strong>5. 需要同行者支持｜这条路我们能走多远？</strong></dt>
+      <dd>孩子需要和同伴交流、表达和合作的机会，家长也需要有人一起讨论进度、分享经验、调整方法。稳定的支持能帮助家庭把在家教育做得更持久。</dd>
+    </dl>
+    <p>这些挑战常常就伴随在家教育的优势而来。自主选课带来了因材施教的空间，也需要方向和专业判断；更多亲子陪伴带来了共同成长的机会，也需要照顾关系和情绪。<strong>关键是怎样让教育的自由转化为孩子真实、稳定、可持续的成长。</strong></p>
+  </section>
+
+  <p>在家学习的家庭，可以先从本站免费的数学、英文阅读和其他学习资源开始。</p>
+  <p><a href="learning/index.html" class="btn btn-outline">浏览免费数学资源</a>
+     <a href="mango-street.html" class="btn btn-outline">浏览免费英文阅读资源</a></p>
+  <p>希望有更规律的练习、老师的反馈和下一步学习建议时，欢迎了解美嘉河畔书房的陪跑计划。</p>
+
+  <section aria-labelledby="support-approach">
+    <h2 id="support-approach">陪跑怎样支持您的家庭？</h2>
+    <ul class="homeschool-points">
+      <li><strong>学习有方向。</strong> 用学习资源、使用指南和每日任务，把下一步安排得更清楚。</li>
+      <li><strong>成长有依据。</strong> 用月度进度反馈、季度评估和一对一反馈，看清孩子走到了哪里。</li>
+      <li><strong>教学有资源。</strong> 用开放教学资源、互动模型和适合程度的练习，帮助孩子理解、表达和应用。</li>
+      <li><strong>陪伴有方法。</strong> 给父母可用的学习安排和反馈，让孩子逐步学会自己管理学习，也给亲子关系留出空间。</li>
+      <li><strong>前行有伙伴。</strong> 让孩子有小班交流的机会，家长也有老师和家长成长资源可以依靠。</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="family-support-sites">
+    <h2 id="family-support-sites">三个平台全面支持在家教育</h2>
+    <div class="mission-grid family-platforms">
+      <div class="mission-card">
+        <h3><a href="https://hearthandheight.org/">美嘉旷野书房</a></h3>
+        <p class="platform-phrases"><strong>家庭成长</strong><span>家长教育</span><span>关系建设</span><span>生命成长</span></p>
+      </div>
+      <div class="mission-card">
+        <h3>美嘉河畔书房</h3>
+        <p class="platform-phrases"><strong>共享资源</strong><span>自主探索</span><span>按需陪跑</span><span>陪伴引导</span></p>
+      </div>
+      <div class="mission-card">
+        <h3><a href="https://joyacademy.online/">美嘉在线学堂</a></h3>
+        <p class="platform-phrases"><strong>专业教育</strong><span>系统课程</span><span>专业教师</span><span>学术成长</span></p>
+      </div>
+    </div>
+    <p>父母仍是孩子教育的重要引导者。三个平台从各自擅长的领域提供支持，帮助父母发挥在家教育的优势，并在专业教学、学业评估和持续陪伴上获得帮助。</p>
+    <p><strong>让孩子拥有学习的自由，让父母拥有教育的信心，让家庭拥有持续成长的力量。</strong></p>
+  </section>
+
+  <h2>从哪一科开始？</h2>
+  <div class="mission-grid">
+    <div class="mission-card">
+      <h3>英文陪跑</h3>
+      <p>许多家庭从英文开始，通过原版阅读、日常练习和开口表达，给孩子建立稳定的学习节奏。</p>
+    </div>
+    <div class="mission-card">
+      <h3>英文加数学陪跑</h3>
+      <p>如果您在家安排孩子的整体学习，建议考虑加选数学，让孩子练习用英文理解数学概念、说清解题思路。</p>
+    </div>
+  </div>
+
+  <h2>陪跑包括什么？</h2>
+  <div class="mission-grid">
+    <div class="mission-card">
+      <h3>每天有合适的练习</h3>
+      <p>根据孩子的程度提供练习账号和使用指导，并推荐每日学习任务，让家长知道接下来可以做什么。</p>
+    </div>
+    <div class="mission-card">
+      <h3>每周有开口机会</h3>
+      <p>英文陪跑安排每周 30 分钟外教小班英语课，给孩子听、说和表达的机会。</p>
+    </div>
+    <div class="mission-card">
+      <h3>定期看进度、调目标</h3>
+      <p>每月提供学习进度反馈，结合季度评估和一对一反馈，帮助家长了解孩子目前的程度，并安排下一步学习。</p>
+    </div>
+  </div>
+
+  <section class="feature-card" aria-labelledby="support-contact">
+    <h2 id="support-contact">想了解费用或加入陪跑？</h2>
+    <p>费用和选科问题可以先问问美嘉。想聊聊孩子的学习安排，或准备加入陪跑，欢迎给我们发邮件。</p>
+    <p><a href="ask.html#ask-starters" class="btn">问问美嘉</a>
+       <a href="mailto:hello@joyfamilylearning.org" class="btn btn-outline">发邮件咨询</a></p>
+    <p><a href="mailto:hello@joyfamilylearning.org">hello@joyfamilylearning.org</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="logo.png" alt="美嘉河畔书房" class="footer-logo">
+      <div class="footer-brand-text">
+        <span class="footer-brand-name">美嘉河畔书房</span>
+        <span class="footer-brand-motto">柔和谦卑 · 静心学习 · 生命传承 · 做光做盐</span>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>快速链接</h4>
+      <ul>
+        <li><a href="index.html">首页</a></li>
+        <li><a href="parentchild.html">亲子在家学习</a></li>
+        <li><a href="homeschool-support.html">在家学习陪跑</a></li>
+        <li><a href="kidsgroupclass.html">儿童小组学习</a></li>
+        <li><a href="resources.html">资源分享</a></li>
+        <li><a href="learning/index.html">亲子数学天地</a></li>
+        <li><a href="faq.html">常见问题</a></li>
+        <li><a href="ask.html">问问美嘉 <span class="ai-badge">AI</span></a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>更多</h4>
+      <ul>
+        <li><a href="privacy-policy.html">隐私政策</a></li>
+        <li><a href="https://hearthandheight.org" target="_blank" rel="noopener">美嘉旷野书房 · 父母生命成长</a></li>
+        <li><a href="https://joyacademy.online" target="_blank" rel="noopener">美嘉在线学堂 · 5-12年级AP学校</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-motto">愿每个孩子都成为各行各业的专业人才 · 做世上的光和盐</p>
+    <p>© 2025 Joy Family Learning · 美嘉河畔书房</p>
+  </div>
+</footer>
+
+</body>
+</html>
